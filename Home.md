@@ -55,9 +55,9 @@ Our project is divided into components, where each component is responsible for 
 	And also serves as a user interface for the doctors to view the data uploaded from the app and label it with sickness classes.
 
 	> **Development environment:** PhpStorm  
-	> **Programming language:** HTML+CSS For display, PHP For logic  
-	> **GitHub repository:** [samyon196/pvd_server](https://github.com/samyon196/pvd_server/)  
+	> **Programming language:** HTML+CSS For display, PHP For logic 
 	> **Wiki page:** [Web Server](www.mywiki.com)  
+	> **GitHub repository:** [samyon196/pvd_server](https://github.com/samyon196/pvd_server/)  
 <br />
 
 * ### Data Processor
@@ -69,6 +69,6 @@ Our project is divided into components, where each component is responsible for 
 
 	> **Development environment:** PyCharm  
 	> **Programming language:** Python  
+	> **Wiki page:** [Data Processor](www.mywiki.com)  
 	> **GitHub repository:** [samyon196/pvd_processor](https://github.com/samyon196/pvd_processor/)  
-	> **Wiki page:** [Data Processor](www.mywiki.com)
 <br />
