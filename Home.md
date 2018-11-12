@@ -1,4 +1,8 @@
 # PVD Project Wiki
+> _A project by Ori Cohen & Samyon Shahnovitch_  
+> _Supervised by Ofer Danino & Erez Fridman_   
+> _Technion EE, SIPL Lab, 2018._  
+<br />
 
 ## Table of contents
 * [Abstract](#abstract)
@@ -6,10 +10,6 @@
 	* [Android App](#android-application)
 	* [Web Server](#web-server)
 	* [Data Processor](#data-processor)
-
-> _A project by Ori Cohen & Samyon Shahnovitch_  
-> _Supervised by Ofer Danino & Erez Fridman_   
-> _Technion EE, SIPL Lab, 2018._  
 <br />
 
 
