@@ -34,10 +34,7 @@ Our project is divided into components, where each component is responsible for 
 The Android app is responsible for the data acquisition part of our project.  
 The app is connecting to the smartphone sensors, records their data and uploads it to our server,  
 While providing a very simple user interface
-sample code:
-```java
-for(int i=0; i<5; i++)
-```
+
 > Development environment: Android Studio 3.2.1  
 > Programming language: Java  
 > GitHub repository: [samyon196/pvd_app](https://github.com/samyon196/pvd_app/)  
