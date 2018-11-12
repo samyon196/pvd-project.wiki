@@ -25,13 +25,6 @@ Project description, as quoted from the project report:
 > Prof. Aharon Hoffman suggested using a free smartphone application that measures the patient's
 > acceleration during walking. The phone is placed in the user's pocket and by command is measuring his
 > acceleration for a few minutes.
-> This project is a follow-up project. However, we needed to do all the work again due to significant failures in
-> the previous results that led to the selection of a new solution. In Part I of the project, we will focus primarily
-> on the initial processing phase, building the application, using a server for the data storage and the system
-> used by the doctor, and processing the initial information that the application measures in order to extract a
-> number of features that we can use more easily to diagnose the disease.
-> Eventually, a learning system will be used to examine these characteristics and classify whether the person is
-> ill and the degree of his illness.
 <br />
 
 ## Components
