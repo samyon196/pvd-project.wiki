@@ -1,9 +1,5 @@
 # PVD Project Wiki
-> _A project by Ori Cohen & Samyon Shahnovitch_  
-> _Supervised by Ofer Danino & Erez Fridman_   
-> _Technion EE, SIPL Lab, 2018._  
-<br />
-
+In this page, we will give a general overview of our project.
 ## Table of contents
 * [Abstract](#abstract)
 * [Components](#components)
