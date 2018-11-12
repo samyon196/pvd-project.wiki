@@ -45,14 +45,18 @@ While providing a very simple user interface
 Our web server is responsible for data exchange between the app and the processor,  
 And also serves as a user interface for the doctors to view the data uploaded from the app and label it with sickness classes.
 
-> Development environment: ??????  
+> Development environment: PhpStorm  
 > Programming language: HTML+CSS For display, PHP For logic  
 > GitHub repository: [samyon196/pvd_server](https://github.com/samyon196/pvd_server/)  
 > Wiki page: [Web Server](www.mywiki.com)  
 <br />
 
 * ### Data Processor
-BLA BLA BLA EXPLAIN ABOUT BLABLA BLA 
+Our data processor downloads the smaples from the srever..  
+Edit..
+Edit..  
+Edit..  
+And uploads it back as a folder
 
 > Development environment: PyCharm  
 > Programming language: Python  
