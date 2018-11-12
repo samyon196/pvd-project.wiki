@@ -44,10 +44,10 @@ Our project is divided into components, where each component is responsible for 
 	The app is connecting to the smartphone sensors, records their data and uploads it to our server,  
 	While providing a very simple user interface
 
-	> **Development environment:**	Android Studio 3.2.1  
-	> **Programming language:**		Java  
-	> **Wiki page:**				[Android application](www.mywiki.com)  
-	> **GitHub repository:**		[samyon196/pvd_app](https://github.com/samyon196/pvd_app/)  	
+	> **Development environment:** Android Studio 3.2.1  
+	> **Programming language:** Java  
+	> **Wiki page:** [Android application](www.mywiki.com)  
+	> **GitHub repository:** [samyon196/pvd_app](https://github.com/samyon196/pvd_app/)  	
 <br />
 
 * ### Web Server
@@ -55,7 +55,7 @@ Our project is divided into components, where each component is responsible for 
 	And also serves as a user interface for the doctors to view the data uploaded from the app and label it with sickness classes.
 
 	> **Development environment:** PhpStorm  
-	> **Programming language:** HTML+CSS For display, PHP For logic 
+	> **Programming language:** HTML+CSS For display, PHP For logic  
 	> **Wiki page:** [Web Server](www.mywiki.com)  
 	> **GitHub repository:** [samyon196/pvd_server](https://github.com/samyon196/pvd_server/)  
 <br />
