@@ -1,6 +1,6 @@
-# Welcome to the PVD Project wiki!
+# PVD Project Wiki
 
-### Table of contents
+## Table of contents
 * [Abstract](#abstract)
 * [Components](#components)
 	* [Android App](#android-application)
@@ -44,20 +44,20 @@ Our project is divided into components, where each component is responsible for 
 	The app is connecting to the smartphone sensors, records their data and uploads it to our server,  
 	While providing a very simple user interface
 
-	> **Development environment:** Android Studio 3.2.1  
-	> **Programming language:** Java  
-	> **GitHub repository:** [samyon196/pvd_app](https://github.com/samyon196/pvd_app/)  
-	> **Wiki page:** [Android application](www.mywiki.com)  
+	> **Development environment:**	Android Studio 3.2.1  
+	> **Programming language:**		Java  
+	> **Wiki page:**				[Android application](www.mywiki.com)  
+	> **GitHub repository:**		[samyon196/pvd_app](https://github.com/samyon196/pvd_app/)  	
 <br />
 
 * ### Web Server
 	Our web server is responsible for data exchange between the app and the processor,  
 	And also serves as a user interface for the doctors to view the data uploaded from the app and label it with sickness classes.
 
-	> Development environment: **PhpStorm**  
-	> Programming language: **HTML+CSS For display, PHP For logic**  
-	> GitHub repository: **[samyon196/pvd_server](https://github.com/samyon196/pvd_server/)**  
-	> Wiki page: **[Web Server](www.mywiki.com)**  
+	> **Development environment:** PhpStorm  
+	> **Programming language:** HTML+CSS For display, PHP For logic  
+	> **GitHub repository:** [samyon196/pvd_server](https://github.com/samyon196/pvd_server/)  
+	> **Wiki page:** [Web Server](www.mywiki.com)  
 <br />
 
 * ### Data Processor
@@ -67,8 +67,8 @@ Our project is divided into components, where each component is responsible for 
 	Edit..  
 	And uploads it back as a folder
 
-	> Development environment: PyCharm  
-	> Programming language: Python  
-	> GitHub repository: [samyon196/pvd_processor](https://github.com/samyon196/pvd_processor/)  
-	> Wiki page: [Data Processor](www.mywiki.com)
+	> **Development environment:** PyCharm  
+	> **Programming language:** Python  
+	> **GitHub repository:** [samyon196/pvd_processor](https://github.com/samyon196/pvd_processor/)  
+	> **Wiki page:** [Data Processor](www.mywiki.com)
 <br />
