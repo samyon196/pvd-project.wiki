@@ -1,1 +1,3 @@
-**_Ori Cohen & Samyon Shahnovitch @ Technion EE, SIPL Lab. 2018_**
+**_A project by Ori Cohen & Samyon Shahnovitch_**  
+**_Supervised by Ofer Danino & Erez Fridman_**   
+**_Technion EE, SIPL Lab, 2018._**  
