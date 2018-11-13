@@ -7,7 +7,7 @@
 		* File transfer
 	* [Web Server](https://github.com/samyon196/pvd_project/wiki/Web-Server)
 		* Index page
-		* Results page
+		* [Results page](https://github.com/samyon196/pvd_project/wiki/Results-Page)  
 	* [Data Processor](https://github.com/samyon196/pvd_project/wiki/Data-Processor)
 		* File transfer, mail
 		* Pre-Processing
