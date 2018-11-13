@@ -1,6 +1,6 @@
 * [Home](https://github.com/samyon196/pvd_project/wiki)
 	* [Data flow](https://github.com/samyon196/pvd_project/wiki/Data-Flow)
-* Components
+* [Components](https://github.com/samyon196/pvd_project/wiki#components)  
 	* [Android App](https://github.com/samyon196/pvd_project/wiki/Android-App)
 		* Permissions
 		* Sensors
