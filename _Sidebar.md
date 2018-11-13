@@ -6,7 +6,7 @@
 		* Sensors
 		* File transfer
 	* [Web Server](https://github.com/samyon196/pvd_project/wiki/Web-Server)
-		* Index page
+		* [Index page](https://github.com/samyon196/pvd_project/wiki/Index-Page)  
 		* [Results page](https://github.com/samyon196/pvd_project/wiki/Results-Page)  
 	* [Data Processor](https://github.com/samyon196/pvd_project/wiki/Data-Processor)
 		* File transfer, mail
